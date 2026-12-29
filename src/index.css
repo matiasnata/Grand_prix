@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.pool-gradient {
+  background: radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.22), transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba(22, 104, 193, 0.35), transparent 50%),
+    linear-gradient(135deg, #04101f 0%, #071b34 48%, #0e4d92 100%);
+}
